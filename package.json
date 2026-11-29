@@ -62,7 +62,7 @@
     "npm": ">=10"
   },
   "dependencies": {
-    "dotenv": "^18.0.9",
+    "dotenv": "^18.0.10",
     "microsoft-cognitiveservices-speech-sdk": "^1.50.0",
     "react": "^19.2.7",
     "react-dom": "^19.2.7",
