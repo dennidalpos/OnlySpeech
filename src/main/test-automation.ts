@@ -279,9 +279,9 @@ export class TestAutomationServer {
           sendJson(response, 400, { error: error.message });
           return;
         }
-        sendJson(response, 500, {
-          error: error instanceof Error ? error.message : String(error)
-        });
+        // The detail stays in the local log; the response never carries internal error text.
+        console.error("Test automation request failed:", error);
+        sendJson(response, 500, { error: "Internal automation error." });
       }
     });
 

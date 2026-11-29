@@ -25,6 +25,7 @@ const removedPowerSettingsWrapperPath = join(
 );
 const projectSpecPath = join(repoRoot, "docs", "PROJECT_SPEC.md");
 const readmePath = join(repoRoot, "README.md");
+const referencePath = join(repoRoot, "REFERENCE.md");
 
 describeWindows("verify-repo.ps1", () => {
   it("hashes intentional duplicates without relying on optional PowerShell cmdlets", () => {
@@ -251,8 +252,10 @@ describeWindows("verify-repo.ps1", () => {
     expect(projectSpec).toContain("`npm run package`");
   });
 
-  it("keeps the root README aligned with the real command surface", () => {
-    const readme = readFileSync(readmePath, "utf8");
+  it("keeps the full reference aligned with the real command surface", () => {
+    // README.md is the short standard overview; the command surface lives in REFERENCE.md.
+    const readme = readFileSync(referencePath, "utf8");
+    expect(readFileSync(readmePath, "utf8")).toContain("REFERENCE.md");
 
     expect(readme).toContain("build/icon.png");
     expect(readme).toContain("## Overview");
