@@ -51,6 +51,6 @@ describeWindows("test-packaged-runtime-automation.ps1", () => {
     }
 
     expect(result.stdout).toContain("[packaged-runtime-automation] executable=");
-    expect(result.stdout).toContain("vitest run tests/packaged-runtime-automation.test.ts");
+    expect(result.stdout).toContain("vitest run tests/main/packaged-runtime-automation.test.ts");
   });
 });

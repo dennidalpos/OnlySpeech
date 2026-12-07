@@ -24,7 +24,7 @@ if (-not (Test-Path -LiteralPath $resolvedExecutablePath)) {
 }
 
 Write-Host "[packaged-runtime-automation] executable=$resolvedExecutablePath"
-Write-Host "[packaged-runtime-automation] npm exec -- vitest run tests/packaged-runtime-automation.test.ts"
+Write-Host "[packaged-runtime-automation] npm exec -- vitest run tests/main/packaged-runtime-automation.test.ts"
 
 if ($DryRun) {
   exit 0
@@ -37,7 +37,7 @@ try {
   Invoke-OnlySpeechStep `
     -Label "packaged-runtime-automation" `
     -FilePath "npm" `
-    -Arguments @("exec", "--", "vitest", "run", "tests/packaged-runtime-automation.test.ts") `
+    -Arguments @("exec", "--", "vitest", "run", "tests/main/packaged-runtime-automation.test.ts") `
     -WorkingDirectory $repoRoot
 } finally {
   if ($null -eq $previousPackagedExecutable) {
