@@ -91,7 +91,7 @@
     "lightningcss-win32-x64-msvc": "1.33.0",
     "typescript": "^6.0.3",
     "typescript-eslint": "^8.61.1",
-    "vite": "^8.3.5",
+    "vite": "^8.4.4",
     "vitest": "^5.1.2",
     "wait-on": "^9.0.10"
   },
