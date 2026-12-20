@@ -71,7 +71,7 @@
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "@rolldown/binding-win32-x64-msvc": "1.2.16",
+    "@rolldown/binding-win32-x64-msvc": "1.5.1",
     "@rollup/rollup-win32-x64-msvc": "4.62.2",
     "@types/jsdom": "^30.0.0",
     "@types/node": "^26.1.1",
@@ -91,11 +91,12 @@
     "lightningcss-win32-x64-msvc": "1.33.0",
     "typescript": "^6.0.3",
     "typescript-eslint": "^8.61.1",
-    "vite": "^8.3.5",
+    "vite": "^8.4.4",
     "vitest": "^5.1.2",
     "wait-on": "^9.0.10"
   },
   "overrides": {
+    "semver@>=7.0.0 <7.8.6": "^7.8.6",
     "axios": "^1.15.0",
     "follow-redirects": "^1.16.1",
     "microsoft-cognitiveservices-speech-sdk": {
